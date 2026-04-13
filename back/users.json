@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "ram",
+      "contact": "45616545",
+      "city": "indore",
+      "address": "indore mp"
+    },
+    {
+      "id": "c39d",
+      "name": "aman",
+      "contact": "576453",
+      "city": "dhar",
+      "address": "dhar (mp)"
+    }
+  ]
+}
